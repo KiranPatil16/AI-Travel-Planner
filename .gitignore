@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-linux/
+venv/
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db# Environment secrets
+.env
+**/.env
+!.env.example
+
+# Authentication test tokens
+.first_account_token
+.isolation_test_token
+**/.first_account_token
+**/.isolation_test_token
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# Local databases and backups
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.backup
+
+# Logs
+*.log
+
+# Editor and source-code backups
+*.bak
+*.before_*
+
+# Test coverage output
+.coverage
+.coverage.*
+htmlcov/
+
+# Temporary files and editor backups
+*.save
+*.before-*
+*.pre_auth_backup
+*.security-backup
+*.backup
+*.backup-*
+*_backup.py
+*_backup_*.py
+backend/=
+
+# Local database copies
+*.db.*
+*.sqlite.*
+
+# Temporary files and backups
+assert
+*.bak
+*.bak*
+*.phase2-backup

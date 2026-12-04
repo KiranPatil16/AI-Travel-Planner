@@ -1,0 +1,15 @@
+{
+  "source": "Ministry of Panchayati Raj - Local Government Directory",
+  "official_directory": "https://lgdirectory.gov.in/",
+  "data_mirror": "https://github.com/ramSeraph/opendata",
+  "license": "GODL-India",
+  "source_dates": [
+    "21Oct2026"
+  ],
+  "districts_requested": 784,
+  "districts_completed": 784,
+  "districts_failed": 0,
+  "subdistrict_count": 7092,
+  "unique_subdistrict_codes": 7092,
+  "cache_directory": "/mnt/e/new/AI-Travel-Planner/backend/india_discovery/data/lgd_subdistrict_cache"
+}

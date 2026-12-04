@@ -1,0 +1,785 @@
+state_code,state_name,region_type,district_code,district_name,source,source_date
+35,Andaman And Nicobar Islands,Union Territory,603,Nicobars,Ministry of Panchayati Raj - LGD,21Oct2026
+35,Andaman And Nicobar Islands,Union Territory,632,North And Middle Andaman,Ministry of Panchayati Raj - LGD,21Oct2026
+35,Andaman And Nicobar Islands,Union Territory,602,South Andamans,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,745,Alluri Sitharama Raju,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,744,Anakapalli,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,502,Ananthapuramu,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,753,Annamayya,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,750,Bapatla,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,503,Chittoor,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,747,Dr. B.R. Ambedkar Konaseema,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,505,East Godavari,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,748,Eluru,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,506,Guntur,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,746,Kakinada,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,510,Krishna,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,511,Kurnool,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,790,Markapuram,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,755,Nandyal,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,749,Ntr,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,751,Palnadu,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,743,Parvathipuram Manyam,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,791,Polavaram,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,517,Prakasam,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,515,Sri Potti Sriramulu Nellore,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,754,Sri Sathya Sai,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,519,Srikakulam,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,752,Tirupati,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,520,Visakhapatnam,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,521,Vizianagaram,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,523,West Godavari,Ministry of Panchayati Raj - LGD,21Oct2026
+28,Andhra Pradesh,State,504,Y.S.R. Kadapa,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,628,Anjaw,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,787,Bichom,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,229,Changlang,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,230,Dibang Valley,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,231,East Kameng,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,232,East Siang,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,718,Kamle,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,786,Keyi Panyor,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,677,Kra Daadi,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,233,Kurung Kumey,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,724,Leparada,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,234,Lohit,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,666,Longding,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,235,Lower Dibang Valley,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,719,Lower Siang,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,236,Lower Subansiri,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,678,Namsai,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,723,Pakke Kessang,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,237,Papum Pare,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,725,Shi Yomi,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,679,Siang,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,238,Tawang,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,239,Tirap,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,240,Upper Siang,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,241,Upper Subansiri,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,242,West Kameng,Ministry of Panchayati Raj - LGD,21Oct2026
+12,Arunachal Pradesh,State,243,West Siang,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,739,Bajali,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,616,Baksa,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,280,Barpeta,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,705,Biswanath,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,281,Bongaigaon,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,282,Cachar,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,708,Charaideo,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,612,Chirang,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,283,Darrang,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,284,Dhemaji,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,285,Dhubri,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,286,Dibrugarh,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,299,Dima Hasao,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,287,Goalpara,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,288,Golaghat,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,289,Hailakandi,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,709,Hojai,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,290,Jorhat,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,291,Kamrup,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,618,Kamrup Metro,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,292,Karbi Anglong,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,294,Kokrajhar,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,295,Lakhimpur,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,706,Majuli,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,296,Marigaon,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,297,Nagaon,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,298,Nalbari,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,300,Sivasagar,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,301,Sonitpur,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,707,South Salmara Mancachar,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,293,Sribhumi,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,756,Tamulpur,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,302,Tinsukia,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,617,Udalguri,Ministry of Panchayati Raj - LGD,21Oct2026
+18,Assam,State,710,West Karbi Anglong,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,188,Araria,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,611,Arwal,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,189,Aurangabad,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,190,Banka,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,191,Begusarai,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,192,Bhagalpur,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,193,Bhojpur,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,194,Buxar,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,195,Darbhanga,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,196,Gaya,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,197,Gopalganj,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,198,Jamui,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,199,Jehanabad,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,200,Kaimur (Bhabua),Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,201,Katihar,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,202,Khagaria,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,203,Kishanganj,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,204,Lakhisarai,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,205,Madhepura,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,206,Madhubani,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,207,Munger,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,208,Muzaffarpur,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,209,Nalanda,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,210,Nawada,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,211,Pashchim Champaran,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,212,Patna,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,213,Purbi Champaran,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,214,Purnia,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,215,Rohtas,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,216,Saharsa,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,217,Samastipur,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,218,Saran,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,219,Sheikhpura,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,220,Sheohar,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,221,Sitamarhi,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,222,Siwan,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,223,Supaul,Ministry of Panchayati Raj - LGD,21Oct2026
+10,Bihar,State,224,Vaishali,Ministry of Panchayati Raj - LGD,21Oct2026
+4,Chandigarh,Union Territory,44,Chandigarh,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,646,Balod,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,644,Balodabazar-Bhatapara,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,649,Balrampur-Ramanujganj,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,374,Bastar,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,650,Bemetara,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,636,Bijapur,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,375,Bilaspur,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,376,Dakshin Bastar Dantewada,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,377,Dhamtari,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,378,Durg,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,645,Gariyaband,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,734,Gaurela-Pendra-Marwahi,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,379,Janjgir-Champa,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,380,Jashpur,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,382,Kabeerdham,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,759,Khairagarh-Chhuikhadan-Gandai,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,643,Kondagaon,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,383,Korba,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,384,Korea,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,385,Mahasamund,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,760,Manendragarh-Chirmiri-Bharatpur(M C B),Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,761,Mohla-Manpur-Ambagarh Chouki,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,647,Mungeli,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,637,Narayanpur,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,386,Raigarh,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,387,Raipur,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,388,Rajnandgaon,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,762,Sakti,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,763,Sarangarh-Bilaigarh,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,642,Sukma,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,648,Surajpur,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,389,Surguja,Ministry of Panchayati Raj - LGD,21Oct2026
+22,Chhattisgarh,State,381,Uttar Bastar Kanker,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,77,Central,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,796,Central North,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,78,East,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,79,New Delhi,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,80,North,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,81,North East,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,82,North West,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,795,Old Delhi,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,794,Outer North,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,83,South,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,670,South East,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,84,South West,Ministry of Panchayati Raj - LGD,21Oct2026
+7,Delhi,Union Territory,85,West,Ministry of Panchayati Raj - LGD,21Oct2026
+30,Goa,State,793,Kushavati,Ministry of Panchayati Raj - LGD,21Oct2026
+30,Goa,State,551,North Goa,Ministry of Panchayati Raj - LGD,21Oct2026
+30,Goa,State,552,South Goa,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,438,Ahmedabad,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,439,Amreli,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,440,Anand,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,672,Arvalli,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,441,Banas Kantha,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,442,Bharuch,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,443,Bhavnagar,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,676,Botad,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,668,Chhotaudepur,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,445,Dahod,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,444,Dangs,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,674,Devbhumi Dwarka,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,446,Gandhinagar,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,675,Gir Somnath,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,447,Jamnagar,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,448,Junagadh,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,449,Kachchh,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,450,Kheda,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,451,Mahesana,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,669,Mahisagar,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,673,Morbi,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,452,Narmada,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,453,Navsari,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,454,Panch Mahals,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,455,Patan,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,456,Porbandar,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,457,Rajkot,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,458,Sabar Kantha,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,459,Surat,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,460,Surendranagar,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,641,Tapi,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,461,Vadodara,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,462,Valsad,Ministry of Panchayati Raj - LGD,21Oct2026
+24,Gujarat,State,789,Vav-Tharad,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,58,Ambala,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,59,Bhiwani,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,701,Charkhi Dadri,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,60,Faridabad,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,61,Fatehabad,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,62,Gurugram,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,792,Hansi,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,63,Hisar,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,64,Jhajjar,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,65,Jind,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,66,Kaithal,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,67,Karnal,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,68,Kurukshetra,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,69,Mahendragarh,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,604,Nuh,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,619,Palwal,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,70,Panchkula,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,71,Panipat,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,72,Rewari,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,73,Rohtak,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,74,Sirsa,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,75,Sonipat,Ministry of Panchayati Raj - LGD,21Oct2026
+6,Haryana,State,76,Yamunanagar,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,15,Bilaspur,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,16,Chamba,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,17,Hamirpur,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,18,Kangra,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,19,Kinnaur,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,20,Kullu,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,21,Lahaul And Spiti,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,22,Mandi,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,23,Shimla,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,24,Sirmaur,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,25,Solan,Ministry of Panchayati Raj - LGD,21Oct2026
+2,Himachal Pradesh,State,26,Una,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,1,Anantnag,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,623,Bandipora,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,3,Baramulla,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,2,Budgam,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,4,Doda,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,626,Ganderbal,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,5,Jammu,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,7,Kathua,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,620,Kishtwar,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,622,Kulgam,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,8,Kupwara,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,10,Poonch,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,11,Pulwama,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,12,Rajouri,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,621,Ramban,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,627,Reasi,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,624,Samba,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,625,Shopian,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,13,Srinagar,Ministry of Panchayati Raj - LGD,21Oct2026
+1,Jammu And Kashmir,Union Territory,14,Udhampur,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,322,Bokaro,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,323,Chatra,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,324,Deoghar,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,325,Dhanbad,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,326,Dumka,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,327,East Singhbum,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,328,Garhwa,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,329,Giridih,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,330,Godda,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,331,Gumla,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,332,Hazaribagh,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,333,Jamtara,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,606,Khunti,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,334,Koderma,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,335,Latehar,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,336,Lohardaga,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,337,Pakur,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,338,Palamu,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,607,Ramgarh,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,339,Ranchi,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,340,Sahebganj,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,341,Saraikela Kharsawan,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,342,Simdega,Ministry of Panchayati Raj - LGD,21Oct2026
+20,Jharkhand,State,343,West Singhbhum,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,524,Bagalkote,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,528,Ballari,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,527,Belagavi,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,526,Bengaluru Rural,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,631,Bengaluru South,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,525,Bengaluru Urban,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,529,Bidar,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,531,Chamarajanagar,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,630,Chikkaballapura,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,532,Chikkamagaluru,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,533,Chitradurga,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,534,Dakshina Kannada,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,535,Davanagere,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,536,Dharwad,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,537,Gadag,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,539,Hassan,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,540,Haveri,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,538,Kalaburagi,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,541,Kodagu,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,542,Kolar,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,543,Koppal,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,544,Mandya,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,545,Mysuru,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,546,Raichur,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,547,Shivamogga,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,548,Tumakuru,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,549,Udupi,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,550,Uttara Kannada,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,738,Vijayanagara,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,530,Vijayapura,Ministry of Panchayati Raj - LGD,21Oct2026
+29,Karnataka,State,635,Yadgir,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,554,Alappuzha,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,555,Ernakulam,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,556,Idukki,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,557,Kannur,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,558,Kasaragod,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,559,Kollam,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,560,Kottayam,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,561,Kozhikode,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,562,Malappuram,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,563,Palakkad,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,564,Pathanamthitta,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,565,Thiruvananthapuram,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,566,Thrissur,Ministry of Panchayati Raj - LGD,21Oct2026
+32,Kerala,State,567,Wayanad,Ministry of Panchayati Raj - LGD,21Oct2026
+37,Ladakh,Union Territory,6,Kargil,Ministry of Panchayati Raj - LGD,21Oct2026
+37,Ladakh,Union Territory,9,Leh Ladakh,Ministry of Panchayati Raj - LGD,21Oct2026
+31,Lakshadweep,Union Territory,553,Lakshadweep District,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,667,Agar-Malwa,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,639,Alirajpur,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,390,Anuppur,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,391,Ashoknagar,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,392,Balaghat,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,393,Barwani,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,394,Betul,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,395,Bhind,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,396,Bhopal,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,397,Burhanpur,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,398,Chhatarpur,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,399,Chhindwara,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,400,Damoh,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,401,Datia,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,402,Dewas,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,403,Dhar,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,404,Dindori,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,406,Guna,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,407,Gwalior,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,408,Harda,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,410,Indore,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,411,Jabalpur,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,412,Jhabua,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,413,Katni,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,405,Khandwa (East Nimar),Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,414,Khargone (West Nimar),Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,784,Maihar,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,415,Mandla,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,416,Mandsaur,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,766,MAUGANJ,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,417,Morena,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,409,Narmadapuram,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,418,Narsimhapur,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,419,Neemuch,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,722,Niwari,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,785,Pandhurna,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,420,Panna,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,421,Raisen,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,422,Rajgarh,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,423,Ratlam,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,424,Rewa,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,425,Sagar,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,426,Satna,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,427,Sehore,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,428,Seoni,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,429,Shahdol,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,430,Shajapur,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,431,Sheopur,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,432,Shivpuri,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,433,Sidhi,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,638,Singrauli,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,434,Tikamgarh,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,435,Ujjain,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,436,Umaria,Ministry of Panchayati Raj - LGD,21Oct2026
+23,Madhya Pradesh,State,437,Vidisha,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,466,Ahilyanagar,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,467,Akola,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,468,Amravati,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,470,Beed,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,471,Bhandara,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,472,Buldhana,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,473,Chandrapur,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,469,Chhatrapati Sambhajinagar,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,488,Dharashiv,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,474,Dhule,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,475,Gadchiroli,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,476,Gondia,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,477,Hingoli,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,478,Jalgaon,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,479,Jalna,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,480,Kolhapur,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,481,Latur,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,482,Mumbai,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,483,Mumbai Suburban,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,484,Nagpur,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,485,Nanded,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,486,Nandurbar,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,487,Nashik,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,665,Palghar,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,489,Parbhani,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,490,Pune,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,491,Raigad,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,492,Ratnagiri,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,493,Sangli,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,494,Satara,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,495,Sindhudurg,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,496,Solapur,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,497,Thane,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,498,Wardha,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,499,Washim,Ministry of Panchayati Raj - LGD,21Oct2026
+27,Maharashtra,State,500,Yavatmal,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,252,Bishnupur,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,253,Chandel,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,254,Churachandpur,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,255,Imphal East,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,256,Imphal West,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,713,Jiribam,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,711,Kakching,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,717,Kamjong,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,712,Kangpokpi,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,714,Noney,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,715,Pherzawl,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,257,Senapati,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,258,Tamenglong,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,716,Tengnoupal,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,259,Thoubal,Ministry of Panchayati Raj - LGD,21Oct2026
+14,Manipur,State,260,Ukhrul,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,273,East Garo Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,657,East Jaintia Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,274,East Khasi Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,740,Eastern West Khasi Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,656,North Garo Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,276,Ri Bhoi,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,277,South Garo Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,663,South West Garo Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,658,South West Khasi Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,278,West Garo Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,275,West Jaintia Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+17,Meghalaya,State,279,West Khasi Hills,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,261,Aizawl,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,262,Champhai,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,726,Hnahthial,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,728,Khawzawl,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,263,Kolasib,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,264,Lawngtlai,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,265,Lunglei,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,266,Mamit,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,727,Saitual,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,268,Serchhip,Ministry of Panchayati Raj - LGD,21Oct2026
+15,Mizoram,State,267,Siaha,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,758,Chumoukedima,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,244,Dimapur,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,614,Kiphire,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,245,Kohima,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,615,Longleng,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,788,Meluri,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,246,Mokokchung,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,247,Mon,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,764,Niuland,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,736,Noklak,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,613,Peren,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,248,Phek,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,765,Shamator,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,757,Tseminyu,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,249,Tuensang,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,250,Wokha,Ministry of Panchayati Raj - LGD,21Oct2026
+13,Nagaland,State,251,Zunheboto,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,344,Anugola,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,345,Balangir,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,346,Baleshwar,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,347,Baragada,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,348,Bhadrak,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,349,Boudh,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,351,Debagada,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,352,Dhenkanal,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,353,Gajapati,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,354,Ganjam,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,355,Jagatsinghapur,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,356,Jajpur,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,357,Jharsuguda,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,358,Kalahandi,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,359,Kandhamala,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,350,Kataka,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,360,Kendrapada,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,361,Kendujhar,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,362,Khordha,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,363,Koraput,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,364,Malkangiri,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,365,Mayurbhanj,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,366,Nabarangpur,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,367,Nayagada,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,368,Nuapada,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,369,Puri,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,370,Rayagada,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,371,Sambalpur,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,372,Subarnapur,Ministry of Panchayati Raj - LGD,21Oct2026
+21,Odisha,State,373,Sundaragada,Ministry of Panchayati Raj - LGD,21Oct2026
+34,Puducherry,Union Territory,598,Karaikal,Ministry of Panchayati Raj - LGD,21Oct2026
+34,Puducherry,Union Territory,600,Puducherry,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,27,Amritsar,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,605,Barnala,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,28,Bathinda,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,29,Faridkot,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,30,Fatehgarh Sahib,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,651,Fazilka,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,31,Ferozepur,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,32,Gurdaspur,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,33,Hoshiarpur,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,34,Jalandhar,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,35,Kapurthala,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,36,Ludhiana,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,737,Malerkotla,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,37,Mansa,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,38,Moga,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,662,Pathankot,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,41,Patiala,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,42,Rupnagar,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,608,S.A.S Nagar,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,43,Sangrur,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,40,Shahid Bhagat Singh Nagar,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,39,Sri Muktsar Sahib,Ministry of Panchayati Raj - LGD,21Oct2026
+3,Punjab,State,609,Tarn Taran,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,86,Ajmer,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,87,Alwar,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,775,Balotra,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,88,Banswara,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,89,Baran,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,90,Barmer,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,774,Beawar,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,91,Bharatpur,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,92,Bhilwara,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,93,Bikaner,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,94,Bundi,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,95,Chittorgarh,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,96,Churu,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,97,Dausa,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,767,Deeg,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,98,Dholpur,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,768,Didwana-Kuchaman,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,99,Dungarpur,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,100,Ganganagar,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,101,Hanumangarh,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,102,Jaipur,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,103,Jaisalmer,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,104,Jalore,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,105,Jhalawar,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,106,Jhunjhunu,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,107,Jodhpur,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,108,Karauli,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,770,Khairthal-Tijara,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,109,Kota,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,782,Kotputli-Behror,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,110,Nagaur,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,111,Pali,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,772,Phalodi,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,629,Pratapgarh,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,112,Rajsamand,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,777,Salumbar,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,113,Sawai Madhopur,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,114,Sikar,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,115,Sirohi,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,116,Tonk,Ministry of Panchayati Raj - LGD,21Oct2026
+8,Rajasthan,State,117,Udaipur,Ministry of Panchayati Raj - LGD,21Oct2026
+11,Sikkim,State,225,Gangtok,Ministry of Panchayati Raj - LGD,21Oct2026
+11,Sikkim,State,228,Gyalshing,Ministry of Panchayati Raj - LGD,21Oct2026
+11,Sikkim,State,226,Mangan,Ministry of Panchayati Raj - LGD,21Oct2026
+11,Sikkim,State,227,Namchi,Ministry of Panchayati Raj - LGD,21Oct2026
+11,Sikkim,State,741,Pakyong,Ministry of Panchayati Raj - LGD,21Oct2026
+11,Sikkim,State,742,Soreng,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,610,Ariyalur,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,730,Chengalpattu,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,568,Chennai,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,569,Coimbatore,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,570,Cuddalore,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,571,Dharmapuri,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,572,Dindigul,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,573,Erode,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,729,Kallakurichi,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,574,Kancheepuram,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,575,Kanniyakumari,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,576,Karur,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,577,Krishnagiri,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,578,Madurai,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,735,Mayiladuthurai,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,579,Nagapattinam,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,580,Namakkal,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,581,Perambalur,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,582,Pudukkottai,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,583,Ramanathapuram,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,731,Ranipet,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,584,Salem,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,585,Sivaganga,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,733,Tenkasi,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,586,Thanjavur,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,587,The Nilgiris,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,588,Theni,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,589,Thiruvallur,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,590,Thiruvarur,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,594,Thoothukkudi,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,591,Tiruchirappalli,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,592,Tirunelveli,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,732,Tirupathur,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,634,Tiruppur,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,593,Tiruvannamalai,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,595,Vellore,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,596,Viluppuram,Ministry of Panchayati Raj - LGD,21Oct2026
+33,Tamil Nadu,State,597,Virudhunagar,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,501,Adilabad,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,690,Bhadradri Kothagudem,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,686,Hanumakonda,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,507,Hyderabad,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,681,Jagitial,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,689,Jangoan,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,687,Jayashankar Bhupalapally,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,695,Jogulamba Gadwal,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,685,Kamareddy,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,508,Karimnagar,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,509,Khammam,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,699,Kumuram Bheem Asifabad,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,688,Mahabubabad,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,512,Mahabubnagar,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,684,Mancherial,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,513,Medak,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,700,Medchal Malkajgiri,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,720,Mulugu,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,694,Nagarkurnool,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,514,Nalgonda,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,721,Narayanpet,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,680,Nirmal,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,516,Nizamabad,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,682,Peddapalli,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,683,Rajanna Sircilla,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,518,Ranga Reddy,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,691,Sangareddy,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,692,Siddipet,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,696,Suryapet,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,698,Vikarabad,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,693,Wanaparthy,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,522,Warangal,Ministry of Panchayati Raj - LGD,21Oct2026
+36,Telangana,State,697,Yadadri Bhuvanagiri,Ministry of Panchayati Raj - LGD,21Oct2026
+38,The Dadra And Nagar Haveli And Daman And Diu,Union Territory,465,Dadra And Nagar Haveli,Ministry of Panchayati Raj - LGD,21Oct2026
+38,The Dadra And Nagar Haveli And Daman And Diu,Union Territory,463,Daman,Ministry of Panchayati Raj - LGD,21Oct2026
+38,The Dadra And Nagar Haveli And Daman And Diu,Union Territory,464,Diu,Ministry of Panchayati Raj - LGD,21Oct2026
+16,Tripura,State,269,Dhalai,Ministry of Panchayati Raj - LGD,21Oct2026
+16,Tripura,State,654,Gomati,Ministry of Panchayati Raj - LGD,21Oct2026
+16,Tripura,State,652,Khowai,Ministry of Panchayati Raj - LGD,21Oct2026
+16,Tripura,State,270,North Tripura,Ministry of Panchayati Raj - LGD,21Oct2026
+16,Tripura,State,653,Sepahijala,Ministry of Panchayati Raj - LGD,21Oct2026
+16,Tripura,State,271,South Tripura,Ministry of Panchayati Raj - LGD,21Oct2026
+16,Tripura,State,655,Unakoti,Ministry of Panchayati Raj - LGD,21Oct2026
+16,Tripura,State,272,West Tripura,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,118,Agra,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,119,Aligarh,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,121,Ambedkar Nagar,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,640,Amethi,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,154,Amroha,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,122,Auraiya,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,140,Ayodhya,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,123,Azamgarh,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,124,Baghpat,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,125,Bahraich,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,126,Ballia,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,127,Balrampur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,128,Banda,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,129,Bara Banki,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,130,Bareilly,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,131,Basti,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,179,Bhadohi,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,132,Bijnor,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,133,Budaun,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,134,Bulandshahr,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,135,Chandauli,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,136,Chitrakoot,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,137,Deoria,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,138,Etah,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,139,Etawah,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,141,Farrukhabad,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,142,Fatehpur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,143,Firozabad,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,144,Gautam Buddha Nagar,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,145,Ghaziabad,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,146,Ghazipur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,147,Gonda,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,148,Gorakhpur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,149,Hamirpur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,661,Hapur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,150,Hardoi,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,163,Hathras,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,151,Jalaun,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,152,Jaunpur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,153,Jhansi,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,155,Kannauj,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,156,Kanpur Dehat,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,157,Kanpur Nagar,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,633,Kasganj,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,158,Kaushambi,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,159,Kheri,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,160,Kushinagar,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,161,Lalitpur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,162,Lucknow,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,165,Mahoba,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,164,Mahrajganj,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,166,Mainpuri,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,167,Mathura,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,168,Mau,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,169,Meerut,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,170,Mirzapur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,171,Moradabad,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,172,Muzaffarnagar,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,173,Pilibhit,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,174,Pratapgarh,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,120,Prayagraj,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,175,Rae Bareli,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,176,Rampur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,177,Saharanpur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,659,Sambhal,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,178,Sant Kabir Nagar,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,180,Shahjahanpur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,660,Shamli,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,181,Shrawasti,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,182,Siddharthnagar,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,183,Sitapur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,184,Sonbhadra,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,185,Sultanpur,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,186,Unnao,Ministry of Panchayati Raj - LGD,21Oct2026
+9,Uttar Pradesh,State,187,Varanasi,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,45,Almora,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,46,Bageshwar,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,47,Chamoli,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,48,Champawat,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,49,Dehradun,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,50,Haridwar,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,51,Nainital,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,52,Pauri Garhwal,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,53,Pithoragarh,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,54,Rudraprayag,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,55,Tehri Garhwal,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,56,Udham Singh Nagar,Ministry of Panchayati Raj - LGD,21Oct2026
+5,Uttarakhand,State,57,Uttarkashi,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,664,Alipurduar,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,305,Bankura,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,307,Birbhum,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,308,Cooch Behar,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,310,Dakshin Dinajpur,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,309,Darjeeling,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,312,Hooghly,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,313,Howrah,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,314,Jalpaiguri,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,703,Jhargram,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,702,Kalimpong,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,315,Kolkata,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,316,Malda,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,319,Murshidabad,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,320,Nadia,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,303,North 24 Parganas,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,704,Paschim Bardhaman,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,318,Paschim Medinipur,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,306,Purba Bardhaman,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,317,Purba Medinipur,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,321,Purulia,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,304,South 24 Parganas,Ministry of Panchayati Raj - LGD,21Oct2026
+19,West Bengal,State,311,Uttar Dinajpur,Ministry of Panchayati Raj - LGD,21Oct2026

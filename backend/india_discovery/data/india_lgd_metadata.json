@@ -1,0 +1,14 @@
+{
+  "source": "Ministry of Panchayati Raj — Local Government Directory (LGD)",
+  "official_directory": "https://lgdirectory.gov.in/",
+  "data_mirror": "https://github.com/ramSeraph/opendata",
+  "license": "GODL-India",
+  "source_date": "21Oct2026",
+  "ingested_at": "2026-10-29T17:11:49.883Z",
+  "state_count": 36,
+  "district_count": 784,
+  "region_type_counts": {
+    "states": 28,
+    "union_territories": 8
+  }
+}

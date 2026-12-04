@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: voyageai-api
+    runtime: python
+    plan: starter
+    region: singapore
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: VOYAGEAI_JWT_SECRET
+        generateValue: true
+      - key: VOYAGEAI_DATABASE_PATH
+        value: /var/data/voyageai.db
+      - key: VOYAGEAI_CORS_ORIGINS
+        sync: false
+    disk:
+      name: voyageai-data
+      mountPath: /var/data
+      sizeGB: 1

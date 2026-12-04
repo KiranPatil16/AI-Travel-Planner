@@ -1,0 +1,136 @@
+
+.itinerary-map-section {
+  margin: 32px 0;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  background: #fff;
+  color: #17211b;
+}
+
+.itinerary-map-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.itinerary-map-eyebrow {
+  margin: 0 0 8px;
+  color: #47785b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.itinerary-map-heading h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.itinerary-map-description {
+  margin: 8px 0 0;
+  color: #68736c;
+  line-height: 1.6;
+}
+
+.itinerary-map-count {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #edf5ee;
+  color: #315d3e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.itinerary-map-frame {
+  height: 420px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #eef1ed;
+}
+
+.itinerary-leaflet-map {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.itinerary-map-empty {
+  padding: 42px 20px;
+  border: 1px dashed #cbd5cd;
+  border-radius: 14px;
+  background: #f8faf8;
+  text-align: center;
+}
+
+.itinerary-map-empty-icon {
+  font-size: 32px;
+}
+
+.itinerary-map-empty h3 {
+  margin: 12px 0 8px;
+}
+
+.itinerary-map-empty p {
+  max-width: 520px;
+  margin: 0 auto;
+  color: #68736c;
+  line-height: 1.6;
+}
+
+.itinerary-map-attribution {
+  margin: 12px 0 0;
+  color: #68736c;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.itinerary-map-popup {
+  min-width: 160px;
+}
+
+.itinerary-map-popup-day {
+  margin: 0 0 6px;
+  color: #47785b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.itinerary-map-popup p {
+  margin: 8px 0;
+}
+
+.itinerary-map-popup-category {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #edf5ee;
+  font-size: 11px;
+}
+
+.itinerary-map-popup a {
+  color: #256b45;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .itinerary-map-section {
+    padding: 16px;
+    margin: 24px 0;
+  }
+
+  .itinerary-map-heading {
+    flex-direction: column;
+  }
+
+  .itinerary-map-heading h2 {
+    font-size: 24px;
+  }
+
+  .itinerary-map-frame {
+    height: 320px;
+  }
+}
